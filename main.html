@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>信息技术与商业咨询｜立足全球 服务大湾区</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Microsoft YaHei", system-ui, sans-serif;
+    }
+    body {
+      background: #f6f8fc;
+      color: #222;
+      line-height: 1.7;
+    }
+
+    /* 导航栏 */
+    nav {
+      background: #0f2447;
+      color: #fff;
+      padding: 16px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 28px;
+      font-size: 15px;
+    }
+    .nav-links a:hover {
+      color: #66c2ff;
+    }
+
+    /* 首屏Banner */
+    .hero {
+      background: linear-gradient(135deg, #102b5a, #2a4b8d);
+      color: white;
+      text-align: center;
+      padding: 100px 5%;
+    }
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+
+    /* 容器 */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    /* 通用区块 */
+    .section {
+      background: #fff;
+      padding: 45px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      margin-bottom: 35px;
+    }
+    .section h2 {
+      color: #0f2447;
+      margin-bottom: 22px;
+      font-size: 26px;
+      border-left: 4px solid #2a4b8d;
+      padding-left: 12px;
+    }
+    .section p {
+      font-size: 17px;
+      margin-bottom: 16px;
+    }
+
+    /* 服务卡片 */
+    .service-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 20px;
+    }
+    .service-card {
+      background: #f0f5ff;
+      padding: 28px;
+      border-radius: 10px;
+    }
+    .service-card h3 {
+      color: #0f2447;
+      margin-bottom: 12px;
+    }
+
+    /* 联系表单 */
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px 16px;
+      margin: 10px 0;
+      border: 1px solid #d0d8e8;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    .contact-form button {
+      background: #0f2447;
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .contact-form button:hover {
+      background: #2a4b8d;
+    }
+
+    /* 底部 */
+    footer {
+      background: #0f2447;
+      color: #fff;
+      text-align: center;
+      padding: 40px 5%;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- 导航 -->
+  <nav>
+    <div class="logo">全球视野 · 大湾区IT咨询</div>
+    <div class="nav-links">
+      <a href="#about">关于我们</a>
+      <a href="#service">核心服务</a>
+      <a href="#value">价值理念</a>
+      <a href="#contact">联系我们</a>
+    </div>
+  </nav>
+
+  <!-- 首屏 -->
+  <div class="hero">
+    <h1>追求卓越，为客户与社会创造价值</h1>
+    <p>前沿技术，我们助力客户化繁为简、发掘机遇，实现数字化变革</p>
+  </div>
+
+  <div class="container">
+    <!-- 关于我们 -->
+    <div id="about" class="section">
+      <h2>关于我们</h2>
+      <p>以洞察为驱动、以成果为导向，助力您加快提升效率和业绩。</p>
+      <p>为您提供全面、可扩展且可持续的信息技术与商业咨询服务，立足全球视野、服务大湾区需求。</p>
+    </div>
+
+    <!-- 核心服务 -->
+    <div id="service" class="section">
+      <h2>核心服务 · 数字化转型</h2>
+      <p>融合人工智能与科技力量，助力客户加速数字化转型。我们分享行业与技术专业见解，共创商业未来。</p>
+      <div class="service-wrap">
+        <div class="service-card">
+          <h3>IT技术咨询</h3>
+          <p>系统架构、云服务、网络建设、数字化落地实施</p>
+        </div>
+        <div class="service-card">
+          <h3>商业战略咨询</h3>
+          <p>流程优化、效率提升、业绩增长方案定制</p>
+        </div>
+        <div class="service-card">
+          <h3>AI智能赋能</h3>
+          <p>人工智能应用、数据洞察、行业数字化升级</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 价值理念 -->
+    <div id="value" class="section">
+      <h2>我们的理念与承诺</h2>
+      <p>我们以客户成功为核心，成为兼具洞察力与资源整合能力的合作伙伴！</p>
+      <p>我们秉持敬业、诚信、负责的企业公民理念，携手各方利益相关者，共建更可持续、更包容的世界。</p>
+      <p><strong>我们始终着眼未来，砥砺前行。</strong></p>
+    </div>
+
+    <!-- 联系我们 -->
+    <div id="contact" class="section">
+      <h2>联系我们</h2>
+      <div class="contact-form">
+        <input type="text" placeholder="您的姓名">
+        <input type="tel" placeholder="联系电话">
+        <input type="email" placeholder="邮箱">
+        <textarea rows="4" placeholder="请简述您的需求..."></textarea>
+        <button>提交咨询</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 底部 -->
+  <footer>
+    © 2026 信息技术与商业咨询服务 | 立足全球 · 深耕大湾区
+  </footer>
+</body>
+</html>
